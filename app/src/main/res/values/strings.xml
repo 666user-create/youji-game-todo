@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">游迹待办</string>
+    <string name="nav_library">游戏库</string>
+    <string name="nav_daily">今日待办</string>
+    <string name="nav_settings">提醒与设置</string>
+    <string name="channel_session_name">游玩中常驻待办</string>
+    <string name="channel_session_desc">开始游玩后在通知栏实时展示该游戏的待办进度</string>
+    <string name="channel_reminder_name">周期任务提醒</string>
+    <string name="channel_reminder_desc">按设定周期定时提醒上线清理游戏日常或周常待办</string>
+    <string name="empty_library_title">你的手游库还是空的</string>
+    <string name="empty_library_subtitle">支持一键导入常见热门手游预设，或从相册选封面自定义添加任意安卓游戏。</string>
+    <string name="cd_game_hero">游戏库引导插画</string>
+    <string name="cd_add_game">导入或添加游戏</string>
+    <string name="cd_back">返回上一页</string>
+    <string name="cd_toggle_theme">切换深浅色主题</string>
+</resources>

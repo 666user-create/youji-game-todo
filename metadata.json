@@ -1,0 +1,6 @@
+{
+  "name": "游迹待办",
+  "description": "个人安卓游戏库与待办伴侣：支持导入手游、配置每日/周常游戏待办与提醒周期、开启游玩后通知栏常驻展示待办，以及下线结算确认。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
